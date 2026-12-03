@@ -48,3 +48,7 @@ npm install
 ## 参考
 
 上游实现：https://github.com/l0ng-ai/openidea
+
+## License
+
+MIT
